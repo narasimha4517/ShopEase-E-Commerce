@@ -1,0 +1,10 @@
+.idea/
+.vscode/
+
+shopease-backend/target/
+
+shopease-frontend/node_modules/
+shopease-frontend/dist/
+
+.DS_Store
+Thumbs.db
